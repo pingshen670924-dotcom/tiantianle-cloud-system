@@ -1,35 +1,35 @@
 {
   "engine_version": "tiantianle_ironlaw_industrial_v1",
-  "generated_at_taiwan": "2026-12-27T23:32:19+08:00",
-  "generated_at_california": "2026-12-27T07:32:19-08:00",
+  "generated_at_taiwan": "2026-12-29T01:07:31+08:00",
+  "generated_at_california": "2026-12-28T09:07:31-08:00",
   "game": "天天樂",
   "latest_draw": {
-    "period": 12016,
-    "draw_date": "2026-12-26",
+    "period": 12017,
+    "draw_date": "2026-12-27",
     "numbers": [
-      10,
+      3,
+      7,
+      13,
       14,
-      30,
-      35,
-      38
+      37
     ]
   },
-  "target_draw_date": "2026-12-27",
+  "target_draw_date": "2026-12-28",
   "freshness": {
-    "california_today": "2026-12-27",
-    "california_time": "07:32:19",
+    "california_today": "2026-12-28",
+    "california_time": "09:07:31",
     "age_days": 1,
     "status": "ok_before_draw",
-    "latest_draw_date": "2026-12-26",
-    "target_draw_date": "2026-12-27",
+    "latest_draw_date": "2026-12-27",
+    "target_draw_date": "2026-12-28",
     "official_prediction_allowed": true
   },
   "official_release_allowed": false,
-  "draw_count": 12016,
+  "draw_count": 12017,
   "history_completeness": {
     "status": "complete",
     "required_minimum": 3000,
-    "current_count": 12016,
+    "current_count": 12017,
     "message": "歷史資料尚未完整，請先完成線上抓取或匯入歷史 CSV"
   },
   "failure_review": {
@@ -154,28 +154,37 @@
     "engine_version": "industrial_v5_unlikely_number_risk_filter",
     "leakage_guard": true,
     "repeat_guard": {
-      "35": {
-        "sample": 88,
-        "repeat_hits": 9,
-        "repeat_rate": 0.1023,
+      "3": {
+        "sample": 94,
+        "repeat_hits": 13,
+        "repeat_rate": 0.1383,
         "baseline": 0.1282,
         "historical_support": false,
         "passed": false,
         "decision": "watch_only_not_main"
       },
-      "38": {
-        "sample": 85,
+      "37": {
+        "sample": 94,
         "repeat_hits": 10,
-        "repeat_rate": 0.1176,
+        "repeat_rate": 0.1064,
         "baseline": 0.1282,
         "historical_support": false,
         "passed": false,
         "decision": "watch_only_not_main"
       },
-      "10": {
+      "7": {
+        "sample": 75,
+        "repeat_hits": 7,
+        "repeat_rate": 0.0933,
+        "baseline": 0.1282,
+        "historical_support": false,
+        "passed": false,
+        "decision": "watch_only_not_main"
+      },
+      "13": {
         "sample": 101,
-        "repeat_hits": 17,
-        "repeat_rate": 0.1683,
+        "repeat_hits": 18,
+        "repeat_rate": 0.1782,
         "baseline": 0.1282,
         "historical_support": true,
         "passed": false,
@@ -183,17 +192,8 @@
       },
       "14": {
         "sample": 110,
-        "repeat_hits": 13,
-        "repeat_rate": 0.1182,
-        "baseline": 0.1282,
-        "historical_support": false,
-        "passed": false,
-        "decision": "watch_only_not_main"
-      },
-      "30": {
-        "sample": 84,
-        "repeat_hits": 9,
-        "repeat_rate": 0.1071,
+        "repeat_hits": 14,
+        "repeat_rate": 0.1273,
         "baseline": 0.1282,
         "historical_support": false,
         "passed": false,
@@ -229,21 +229,21 @@
       "snapshots": 5,
       "top10_retention": 1.0,
       "consensus_counts": {
-        "13": 5,
+        "28": 4,
         "9": 5,
-        "28": 3,
         "4": 5,
-        "39": 3,
+        "18": 5,
+        "17": 4,
         "15": 5,
-        "17": 3,
-        "18": 4,
-        "25": 5,
-        "8": 5,
         "2": 4,
-        "29": 4,
-        "37": 5,
+        "8": 5,
+        "39": 4,
         "27": 4,
-        "20": 4
+        "29": 4,
+        "25": 4,
+        "12": 3,
+        "36": 2,
+        "20": 2
       }
     },
     "dependency_analysis": {
@@ -254,30 +254,30 @@
         {
           "lag": 1,
           "samples": 1799,
-          "average_overlap": 0.6543,
+          "average_overlap": 0.6548,
           "random_expectation": 0.641,
-          "edge": 0.0132
+          "edge": 0.0138
         },
         {
           "lag": 2,
           "samples": 1798,
-          "average_overlap": 0.6585,
+          "average_overlap": 0.6591,
           "random_expectation": 0.641,
-          "edge": 0.0175
+          "edge": 0.018
         },
         {
           "lag": 3,
           "samples": 1797,
-          "average_overlap": 0.6633,
+          "average_overlap": 0.6639,
           "random_expectation": 0.641,
-          "edge": 0.0223
+          "edge": 0.0229
         },
         {
           "lag": 4,
           "samples": 1796,
-          "average_overlap": 0.6359,
+          "average_overlap": 0.6353,
           "random_expectation": 0.641,
-          "edge": -0.0052
+          "edge": -0.0057
         },
         {
           "lag": 5,
@@ -299,8 +299,8 @@
         120
       ],
       "recent_edges": [
-        0.0513,
-        -0.0321
+        0.0679,
+        -0.0404
       ],
       "recent_performance_passed": false
     },
@@ -333,15 +333,15 @@
       "rolling_windows": {
         "60": {
           "rounds": 60,
-          "top10_avg_hits": 1.333,
-          "top15_avg_hits": 1.833,
-          "top10_edge_vs_random": 0.0513
+          "top10_avg_hits": 1.35,
+          "top15_avg_hits": 1.85,
+          "top10_edge_vs_random": 0.0679
         },
         "120": {
           "rounds": 120,
-          "top10_avg_hits": 1.25,
-          "top15_avg_hits": 1.825,
-          "top10_edge_vs_random": -0.0321
+          "top10_avg_hits": 1.242,
+          "top15_avg_hits": 1.817,
+          "top10_edge_vs_random": -0.0404
         },
         "360": {
           "rounds": 360,
@@ -374,8 +374,8 @@
           "max_hits": 2,
           "target_precision_rate": 0.95,
           "rounds": 360,
-          "success_count": 81,
-          "success_rate": 0.225,
+          "success_count": 82,
+          "success_rate": 0.2278,
           "status": "rolling_adjust",
           "action": "未達95%門檻，自動降級觀察並滾動調整"
         },
@@ -448,16 +448,16 @@
           "model": "markov_chain",
           "name": "馬可夫鏈",
           "top10": [
-            11,
-            17,
-            25,
-            20,
-            32,
+            12,
+            4,
+            26,
+            27,
+            2,
+            7,
             10,
-            13,
-            39,
-            22,
-            4
+            34,
+            33,
+            36
           ],
           "method": "依上期號碼建立狀態轉移矩陣"
         },
@@ -465,15 +465,15 @@
           "model": "time_series",
           "name": "時間序列",
           "top10": [
-            28,
             7,
+            3,
+            28,
             32,
             10,
-            3,
             1,
-            21,
-            17,
             20,
+            21,
+            29,
             8
           ],
           "method": "以快慢 EWMA 追蹤號碼動能"
@@ -482,32 +482,32 @@
           "model": "neural_network",
           "name": "神經網路",
           "top10": [
-            17,
-            13,
             28,
+            9,
             5,
-            39,
-            20,
-            37,
+            26,
+            4,
+            17,
             31,
-            1,
-            25
+            18,
+            8,
+            20
           ],
           "method": "以頻率、遺漏、轉移與動能做非線性綜合"
         }
       ],
       "consensus_top12": [
-        17,
-        20,
-        32,
-        10,
-        13,
-        39,
-        28,
-        11,
-        25,
+        4,
+        26,
         7,
+        10,
+        28,
+        12,
+        27,
+        2,
+        34,
         3,
+        32,
         1
       ],
       "warning": "進階模型只能提供輔助評分，必須通過回測與發布門檻才能進入主推"
@@ -518,8 +518,8 @@
       "models": {
         "markov_chain": {
           "rounds": 180,
-          "top10_avg_hits": 1.294,
-          "top10_edge_vs_random": 0.0124
+          "top10_avg_hits": 1.289,
+          "top10_edge_vs_random": 0.0068
         },
         "time_series": {
           "rounds": 180,
@@ -528,8 +528,8 @@
         },
         "neural_network": {
           "rounds": 180,
-          "top10_avg_hits": 1.228,
-          "top10_edge_vs_random": -0.0543
+          "top10_avg_hits": 1.222,
+          "top10_edge_vs_random": -0.0598
         }
       }
     },
@@ -540,39 +540,24 @@
         {
           "number": 38,
           "avoid_score": 1.0,
-          "appearance_score": 0.0,
-          "candidate_rank": 39,
+          "appearance_score": 0.0115,
+          "candidate_rank": 32,
           "stability_count": 0,
           "weak_signal_count": 1,
           "reasons": [
             "昨日預測號未達極強重入門檻",
-            "連莊守門未通過",
             "擾動模型無穩定共識",
             "Top24外"
           ],
           "warning": "低機率不代表不會開出"
         },
         {
-          "number": 35,
-          "avoid_score": 1.0,
-          "appearance_score": 0.0086,
-          "candidate_rank": 24,
-          "stability_count": 0,
-          "weak_signal_count": 6,
-          "reasons": [
-            "連莊守門未通過",
-            "擾動模型無穩定共識",
-            "短中長期與關聯指標偏弱"
-          ],
-          "warning": "低機率不代表不會開出"
-        },
-        {
           "number": 34,
           "avoid_score": 1.0,
-          "appearance_score": 0.0101,
-          "candidate_rank": 35,
+          "appearance_score": 0.0086,
+          "candidate_rank": 37,
           "stability_count": 0,
-          "weak_signal_count": 5,
+          "weak_signal_count": 6,
           "reasons": [
             "昨日預測號未達極強重入門檻",
             "擾動模型無穩定共識",
@@ -584,8 +569,8 @@
         {
           "number": 32,
           "avoid_score": 1.0,
-          "appearance_score": 0.012,
-          "candidate_rank": 32,
+          "appearance_score": 0.0104,
+          "candidate_rank": 34,
           "stability_count": 0,
           "weak_signal_count": 4,
           "reasons": [
@@ -598,7 +583,7 @@
         {
           "number": 31,
           "avoid_score": 1.0,
-          "appearance_score": 0.0169,
+          "appearance_score": 0.0159,
           "candidate_rank": 26,
           "stability_count": 0,
           "weak_signal_count": 2,
@@ -612,10 +597,10 @@
         {
           "number": 26,
           "avoid_score": 1.0,
-          "appearance_score": 0.014,
-          "candidate_rank": 29,
+          "appearance_score": 0.0145,
+          "candidate_rank": 27,
           "stability_count": 0,
-          "weak_signal_count": 2,
+          "weak_signal_count": 3,
           "reasons": [
             "昨日預測號未達極強重入門檻",
             "擾動模型無穩定共識",
@@ -626,13 +611,14 @@
         {
           "number": 24,
           "avoid_score": 1.0,
-          "appearance_score": 0.0106,
-          "candidate_rank": 34,
+          "appearance_score": 0.0082,
+          "candidate_rank": 38,
           "stability_count": 0,
-          "weak_signal_count": 4,
+          "weak_signal_count": 5,
           "reasons": [
             "昨日預測號未達極強重入門檻",
             "擾動模型無穩定共識",
+            "短中長期與關聯指標偏弱",
             "Top24外"
           ],
           "warning": "低機率不代表不會開出"
@@ -640,8 +626,8 @@
         {
           "number": 23,
           "avoid_score": 1.0,
-          "appearance_score": 0.0145,
-          "candidate_rank": 27,
+          "appearance_score": 0.0144,
+          "candidate_rank": 28,
           "stability_count": 0,
           "weak_signal_count": 1,
           "reasons": [
@@ -654,10 +640,10 @@
         {
           "number": 21,
           "avoid_score": 1.0,
-          "appearance_score": 0.0143,
-          "candidate_rank": 28,
+          "appearance_score": 0.011,
+          "candidate_rank": 33,
           "stability_count": 0,
-          "weak_signal_count": 1,
+          "weak_signal_count": 3,
           "reasons": [
             "昨日預測號未達極強重入門檻",
             "擾動模型無穩定共識",
@@ -669,7 +655,7 @@
           "number": 19,
           "avoid_score": 1.0,
           "appearance_score": 0.014,
-          "candidate_rank": 30,
+          "candidate_rank": 29,
           "stability_count": 0,
           "weak_signal_count": 2,
           "reasons": [
@@ -682,7 +668,7 @@
         {
           "number": 16,
           "avoid_score": 1.0,
-          "appearance_score": 0.0099,
+          "appearance_score": 0.009,
           "candidate_rank": 36,
           "stability_count": 0,
           "weak_signal_count": 5,
@@ -698,12 +684,26 @@
           "number": 14,
           "avoid_score": 1.0,
           "appearance_score": 0.0,
-          "candidate_rank": 38,
+          "candidate_rank": 39,
           "stability_count": 0,
-          "weak_signal_count": 3,
+          "weak_signal_count": 1,
           "reasons": [
             "昨日預測號未達極強重入門檻",
             "連莊守門未通過",
+            "擾動模型無穩定共識",
+            "Top24外"
+          ],
+          "warning": "低機率不代表不會開出"
+        },
+        {
+          "number": 11,
+          "avoid_score": 1.0,
+          "appearance_score": 0.0099,
+          "candidate_rank": 35,
+          "stability_count": 0,
+          "weak_signal_count": 4,
+          "reasons": [
+            "昨日預測號未達極強重入門檻",
             "擾動模型無穩定共識",
             "Top24外"
           ],
@@ -714,9 +714,9 @@
     "unlikely_backtest": {
       "rounds": 120,
       "avoid_size": 10,
-      "avg_accidental_hits": 1.242,
+      "avg_accidental_hits": 1.25,
       "random_expectation": 1.282,
-      "edge_vs_random": -0.0404,
+      "edge_vs_random": -0.0321,
       "zero_hit_rate": 0.208
     },
     "model_audit": {
@@ -726,68 +726,34 @@
     },
     "regime_analysis": {
       "latest_signature": {
-        "sum": 127,
-        "odd_even": "1:4",
-        "small_big": "2:3",
+        "sum": 74,
+        "odd_even": "4:1",
+        "small_big": "4:1",
         "zones": {
-          "01-10": 1,
-          "11-20": 1,
-          "21-30": 1,
-          "31-39": 2
+          "01-10": 2,
+          "11-20": 2,
+          "31-39": 1
         },
         "tails": {
-          "0": 2,
-          "4": 1,
-          "5": 1,
-          "8": 1
+          "3": 2,
+          "7": 2,
+          "4": 1
         },
-        "span": 28,
-        "consecutive_pairs": 0
+        "span": 34,
+        "consecutive_pairs": 1
       },
-      "sum_zscore": 1.317,
-      "span_zscore": 0.123,
+      "sum_zscore": -0.969,
+      "span_zscore": 1.131,
       "messages": [
         "未見明顯異常型態"
       ]
     },
     "candidates": [
       {
-        "number": 13,
-        "score": 0.9706,
-        "confidence_index": 97.6,
-        "omission": 12,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "遺漏補償",
-          "神經網路綜合",
-          "尾數區間",
-          "中期穩定"
-        ],
-        "stability_count": 5,
-        "stability_rate": 1.0
-      },
-      {
-        "number": 9,
-        "score": 0.9316,
-        "confidence_index": 95.6,
-        "omission": 6,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "共現關聯",
-          "神經網路綜合",
-          "中期穩定",
-          "穩定共識"
-        ],
-        "stability_count": 5,
-        "stability_rate": 1.0
-      },
-      {
         "number": 28,
-        "score": 0.888,
-        "confidence_index": 93.5,
-        "omission": 1,
+        "score": 0.944,
+        "confidence_index": 96.3,
+        "omission": 2,
         "repeat_guard": null,
         "previous_prediction_guard": null,
         "reasons": [
@@ -796,14 +762,14 @@
           "尾數區間",
           "中期穩定"
         ],
-        "stability_count": 3,
-        "stability_rate": 0.6
+        "stability_count": 4,
+        "stability_rate": 0.8
       },
       {
-        "number": 4,
-        "score": 0.842,
-        "confidence_index": 91.3,
-        "omission": 10,
+        "number": 9,
+        "score": 0.8798,
+        "confidence_index": 93.1,
+        "omission": 7,
         "repeat_guard": null,
         "previous_prediction_guard": null,
         "reasons": [
@@ -816,93 +782,63 @@
         "stability_rate": 1.0
       },
       {
-        "number": 39,
-        "score": 0.7963,
-        "confidence_index": 89.0,
-        "omission": 3,
+        "number": 4,
+        "score": 0.8428,
+        "confidence_index": 91.3,
+        "omission": 11,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "遺漏補償",
+          "共現關聯",
+          "馬可夫轉移",
+          "神經網路綜合"
+        ],
+        "stability_count": 5,
+        "stability_rate": 1.0
+      },
+      {
+        "number": 18,
+        "score": 0.8116,
+        "confidence_index": 89.8,
+        "omission": 4,
         "repeat_guard": null,
         "previous_prediction_guard": null,
         "reasons": [
           "共現關聯",
           "神經網路綜合",
-          "日期牌"
-        ],
-        "stability_count": 3,
-        "stability_rate": 0.6
-      },
-      {
-        "number": 15,
-        "score": 0.7939,
-        "confidence_index": 88.9,
-        "omission": 16,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "遺漏補償",
-          "神經網路綜合",
-          "穩定共識"
+          "尾數區間",
+          "中期穩定"
         ],
         "stability_count": 5,
         "stability_rate": 1.0
       },
       {
         "number": 17,
-        "score": 0.792,
-        "confidence_index": 88.8,
-        "omission": 2,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "馬可夫轉移",
-          "時間序列動能",
-          "神經網路綜合",
-          "尾數區間"
-        ],
-        "stability_count": 3,
-        "stability_rate": 0.6
-      },
-      {
-        "number": 18,
-        "score": 0.7864,
-        "confidence_index": 88.5,
+        "score": 0.7948,
+        "confidence_index": 88.9,
         "omission": 3,
         "repeat_guard": null,
         "previous_prediction_guard": null,
         "reasons": [
+          "共現關聯",
           "神經網路綜合",
           "尾數區間",
-          "中期穩定",
-          "日期牌"
+          "中期穩定"
         ],
         "stability_count": 4,
         "stability_rate": 0.8
       },
       {
-        "number": 25,
-        "score": 0.7831,
-        "confidence_index": 88.4,
-        "omission": 4,
+        "number": 15,
+        "score": 0.7465,
+        "confidence_index": 86.6,
+        "omission": 17,
         "repeat_guard": null,
         "previous_prediction_guard": null,
         "reasons": [
-          "馬可夫轉移",
-          "神經網路綜合",
-          "尾數區間",
-          "日期牌"
-        ],
-        "stability_count": 5,
-        "stability_rate": 1.0
-      },
-      {
-        "number": 8,
-        "score": 0.7666,
-        "confidence_index": 87.6,
-        "omission": 7,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "時間序列動能",
-          "神經網路綜合",
+          "遺漏補償",
+          "共現關聯",
           "尾數區間",
           "穩定共識"
         ],
@@ -911,29 +847,224 @@
       },
       {
         "number": 2,
-        "score": 0.7529,
-        "confidence_index": 86.9,
-        "omission": 4,
+        "score": 0.7436,
+        "confidence_index": 86.4,
+        "omission": 5,
         "repeat_guard": null,
         "previous_prediction_guard": null,
         "reasons": [
-          "神經網路綜合",
+          "馬可夫轉移",
           "穩定共識"
         ],
         "stability_count": 4,
         "stability_rate": 0.8
       },
       {
+        "number": 8,
+        "score": 0.728,
+        "confidence_index": 85.7,
+        "omission": 8,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "神經網路綜合",
+          "尾數區間",
+          "穩定共識"
+        ],
+        "stability_count": 5,
+        "stability_rate": 1.0
+      },
+      {
+        "number": 39,
+        "score": 0.7132,
+        "confidence_index": 84.9,
+        "omission": 4,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "工業級綜合分數",
+          "穩定共識"
+        ],
+        "stability_count": 4,
+        "stability_rate": 0.8
+      },
+      {
+        "number": 27,
+        "score": 0.6939,
+        "confidence_index": 84.0,
+        "omission": 15,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "遺漏補償",
+          "共現關聯",
+          "馬可夫轉移",
+          "尾數區間"
+        ],
+        "stability_count": 4,
+        "stability_rate": 0.8
+      },
+      {
         "number": 29,
-        "score": 0.7348,
-        "confidence_index": 86.0,
+        "score": 0.6863,
+        "confidence_index": 83.6,
+        "omission": 4,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "共現關聯",
+          "時間序列動能",
+          "尾數區間",
+          "穩定共識"
+        ],
+        "stability_count": 4,
+        "stability_rate": 0.8
+      },
+      {
+        "number": 25,
+        "score": 0.6682,
+        "confidence_index": 82.7,
+        "omission": 5,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "尾數區間",
+          "穩定共識"
+        ],
+        "stability_count": 4,
+        "stability_rate": 0.8
+      },
+      {
+        "number": 12,
+        "score": 0.5757,
+        "confidence_index": 78.2,
+        "omission": 18,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "遺漏補償",
+          "馬可夫轉移",
+          "日期牌"
+        ],
+        "stability_count": 3,
+        "stability_rate": 0.6
+      },
+      {
+        "number": 36,
+        "score": 0.5435,
+        "confidence_index": 76.6,
+        "omission": 2,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "馬可夫轉移"
+        ],
+        "stability_count": 2,
+        "stability_rate": 0.4
+      },
+      {
+        "number": 20,
+        "score": 0.4932,
+        "confidence_index": 74.2,
+        "omission": 19,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "遺漏補償",
+          "共現關聯",
+          "時間序列動能",
+          "神經網路綜合"
+        ],
+        "stability_count": 2,
+        "stability_rate": 0.4
+      },
+      {
+        "number": 22,
+        "score": 0.4831,
+        "confidence_index": 73.7,
+        "omission": 2,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "工業級綜合分數"
+        ],
+        "stability_count": 2,
+        "stability_rate": 0.4
+      },
+      {
+        "number": 1,
+        "score": 0.4609,
+        "confidence_index": 72.6,
         "omission": 3,
         "repeat_guard": null,
         "previous_prediction_guard": null,
         "reasons": [
           "時間序列動能",
-          "神經網路綜合",
+          "日期牌"
+        ],
+        "stability_count": 1,
+        "stability_rate": 0.2
+      },
+      {
+        "number": 33,
+        "score": 0.4254,
+        "confidence_index": 70.8,
+        "omission": 14,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "遺漏補償",
+          "共現關聯",
+          "馬可夫轉移"
+        ],
+        "stability_count": 1,
+        "stability_rate": 0.2
+      },
+      {
+        "number": 30,
+        "score": 0.3668,
+        "confidence_index": 68.0,
+        "omission": 1,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "工業級綜合分數"
+        ],
+        "stability_count": 1,
+        "stability_rate": 0.2
+      },
+      {
+        "number": 35,
+        "score": 0.1953,
+        "confidence_index": 59.6,
+        "omission": 1,
+        "repeat_guard": null,
+        "previous_prediction_guard": null,
+        "reasons": [
+          "工業級綜合分數"
+        ],
+        "stability_count": 0,
+        "stability_rate": 0.0
+      },
+      {
+        "number": 13,
+        "score": 0.2547,
+        "confidence_index": 62.5,
+        "omission": 0,
+        "repeat_guard": {
+          "sample": 101,
+          "repeat_hits": 18,
+          "repeat_rate": 0.1782,
+          "baseline": 0.1282,
+          "historical_support": true,
+          "passed": false,
+          "decision": "watch_only_not_main"
+        },
+        "previous_prediction_guard": null,
+        "reasons": [
           "尾數區間",
+          "中期穩定",
+          "連莊觀察不主推",
           "穩定共識"
         ],
         "stability_count": 4,
@@ -941,158 +1072,60 @@
       },
       {
         "number": 37,
-        "score": 0.7312,
-        "confidence_index": 85.8,
-        "omission": 12,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "遺漏補償",
-          "神經網路綜合",
-          "日期牌",
-          "穩定共識"
-        ],
-        "stability_count": 5,
-        "stability_rate": 1.0
-      },
-      {
-        "number": 27,
-        "score": 0.6631,
-        "confidence_index": 82.5,
-        "omission": 14,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "遺漏補償",
-          "尾數區間",
-          "日期牌",
-          "穩定共識"
-        ],
-        "stability_count": 4,
-        "stability_rate": 0.8
-      },
-      {
-        "number": 20,
-        "score": 0.6388,
-        "confidence_index": 81.3,
-        "omission": 18,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "遺漏補償",
-          "馬可夫轉移",
-          "時間序列動能",
-          "神經網路綜合"
-        ],
-        "stability_count": 4,
-        "stability_rate": 0.8
-      },
-      {
-        "number": 22,
-        "score": 0.626,
-        "confidence_index": 80.7,
-        "omission": 1,
-        "repeat_guard": null,
+        "score": 0.2427,
+        "confidence_index": 61.9,
+        "omission": 0,
+        "repeat_guard": {
+          "sample": 94,
+          "repeat_hits": 10,
+          "repeat_rate": 0.1064,
+          "baseline": 0.1282,
+          "historical_support": false,
+          "passed": false,
+          "decision": "watch_only_not_main"
+        },
         "previous_prediction_guard": null,
         "reasons": [
           "共現關聯",
-          "日期牌"
+          "日期牌",
+          "連莊守門未通過",
+          "穩定共識"
         ],
-        "stability_count": 3,
-        "stability_rate": 0.6
+        "stability_count": 4,
+        "stability_rate": 0.8
       },
       {
         "number": 3,
-        "score": 0.6135,
-        "confidence_index": 80.1,
-        "omission": 1,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "共現關聯",
-          "時間序列動能",
-          "神經網路綜合"
-        ],
-        "stability_count": 2,
-        "stability_rate": 0.4
-      },
-      {
-        "number": 36,
-        "score": 0.561,
-        "confidence_index": 77.5,
-        "omission": 1,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "工業級綜合分數"
-        ],
-        "stability_count": 3,
-        "stability_rate": 0.6
-      },
-      {
-        "number": 12,
-        "score": 0.4715,
-        "confidence_index": 73.1,
-        "omission": 17,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "遺漏補償",
-          "日期牌"
-        ],
-        "stability_count": 2,
-        "stability_rate": 0.4
-      },
-      {
-        "number": 1,
-        "score": 0.3972,
-        "confidence_index": 69.5,
-        "omission": 2,
-        "repeat_guard": null,
+        "score": 0.1351,
+        "confidence_index": 56.6,
+        "omission": 0,
+        "repeat_guard": {
+          "sample": 94,
+          "repeat_hits": 13,
+          "repeat_rate": 0.1383,
+          "baseline": 0.1282,
+          "historical_support": false,
+          "passed": false,
+          "decision": "watch_only_not_main"
+        },
         "previous_prediction_guard": null,
         "reasons": [
           "時間序列動能",
-          "神經網路綜合"
+          "尾數區間",
+          "連莊守門未通過"
         ],
-        "stability_count": 0,
-        "stability_rate": 0.0
-      },
-      {
-        "number": 33,
-        "score": 0.3624,
-        "confidence_index": 67.8,
-        "omission": 13,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "遺漏補償",
-          "共現關聯"
-        ],
-        "stability_count": 0,
-        "stability_rate": 0.0
+        "stability_count": 2,
+        "stability_rate": 0.4
       },
       {
         "number": 7,
-        "score": 0.3465,
-        "confidence_index": 67.0,
-        "omission": 2,
-        "repeat_guard": null,
-        "previous_prediction_guard": null,
-        "reasons": [
-          "時間序列動能"
-        ],
-        "stability_count": 0,
-        "stability_rate": 0.0
-      },
-      {
-        "number": 30,
-        "score": 0.071,
-        "confidence_index": 53.5,
+        "score": 0.0183,
+        "confidence_index": 50.9,
         "omission": 0,
         "repeat_guard": {
-          "sample": 84,
-          "repeat_hits": 9,
-          "repeat_rate": 0.1071,
+          "sample": 75,
+          "repeat_hits": 7,
+          "repeat_rate": 0.0933,
           "baseline": 0.1282,
           "historical_support": false,
           "passed": false,
@@ -1100,27 +1133,9 @@
         },
         "previous_prediction_guard": null,
         "reasons": [
-          "連莊守門未通過"
-        ],
-        "stability_count": 1,
-        "stability_rate": 0.2
-      },
-      {
-        "number": 35,
-        "score": 0.0086,
-        "confidence_index": 50.4,
-        "omission": 0,
-        "repeat_guard": {
-          "sample": 88,
-          "repeat_hits": 9,
-          "repeat_rate": 0.1023,
-          "baseline": 0.1282,
-          "historical_support": false,
-          "passed": false,
-          "decision": "watch_only_not_main"
-        },
-        "previous_prediction_guard": null,
-        "reasons": [
+          "馬可夫轉移",
+          "時間序列動能",
+          "尾數區間",
           "連莊守門未通過"
         ],
         "stability_count": 0,
@@ -1128,9 +1143,9 @@
       },
       {
         "number": 5,
-        "score": 0.0171,
+        "score": 0.0161,
         "confidence_index": 50.8,
-        "omission": 7,
+        "omission": 8,
         "repeat_guard": null,
         "previous_prediction_guard": {
           "passed": false,
@@ -1141,7 +1156,6 @@
         },
         "reasons": [
           "昨日預測號未達極強重入門檻",
-          "時間序列動能",
           "神經網路綜合",
           "中期穩定"
         ],
@@ -1150,15 +1164,15 @@
       },
       {
         "number": 31,
-        "score": 0.0169,
+        "score": 0.0159,
         "confidence_index": 50.8,
-        "omission": 4,
+        "omission": 5,
         "repeat_guard": null,
         "previous_prediction_guard": {
           "passed": false,
           "decision": "blocked_previous_prediction",
           "validated_dependency": false,
-          "strong_condition_count": 0,
+          "strong_condition_count": 1,
           "required_strong_conditions": 2
         },
         "reasons": [
@@ -1171,30 +1185,8 @@
         "stability_rate": 0.0
       },
       {
-        "number": 23,
+        "number": 26,
         "score": 0.0145,
-        "confidence_index": 50.7,
-        "omission": 2,
-        "repeat_guard": null,
-        "previous_prediction_guard": {
-          "passed": false,
-          "decision": "blocked_previous_prediction",
-          "validated_dependency": false,
-          "strong_condition_count": 0,
-          "required_strong_conditions": 2
-        },
-        "reasons": [
-          "昨日預測號未達極強重入門檻",
-          "共現關聯",
-          "時間序列動能",
-          "尾數區間"
-        ],
-        "stability_count": 0,
-        "stability_rate": 0.0
-      },
-      {
-        "number": 21,
-        "score": 0.0143,
         "confidence_index": 50.7,
         "omission": 8,
         "repeat_guard": null,
@@ -1207,7 +1199,7 @@
         },
         "reasons": [
           "昨日預測號未達極強重入門檻",
-          "時間序列動能",
+          "馬可夫轉移",
           "神經網路綜合",
           "尾數區間"
         ],
@@ -1215,10 +1207,10 @@
         "stability_rate": 0.0
       },
       {
-        "number": 26,
-        "score": 0.014,
+        "number": 23,
+        "score": 0.0144,
         "confidence_index": 50.7,
-        "omission": 7,
+        "omission": 3,
         "repeat_guard": null,
         "previous_prediction_guard": {
           "passed": false,
@@ -1229,8 +1221,8 @@
         },
         "reasons": [
           "昨日預測號未達極強重入門檻",
-          "神經網路綜合",
-          "尾數區間"
+          "尾數區間",
+          "日期牌"
         ],
         "stability_count": 0,
         "stability_rate": 0.0
@@ -1239,130 +1231,6 @@
         "number": 19,
         "score": 0.014,
         "confidence_index": 50.7,
-        "omission": 11,
-        "repeat_guard": null,
-        "previous_prediction_guard": {
-          "passed": false,
-          "decision": "blocked_previous_prediction",
-          "validated_dependency": false,
-          "strong_condition_count": 1,
-          "required_strong_conditions": 2
-        },
-        "reasons": [
-          "昨日預測號未達極強重入門檻",
-          "遺漏補償",
-          "共現關聯",
-          "神經網路綜合"
-        ],
-        "stability_count": 0,
-        "stability_rate": 0.0
-      },
-      {
-        "number": 11,
-        "score": 0.0122,
-        "confidence_index": 50.6,
-        "omission": 25,
-        "repeat_guard": null,
-        "previous_prediction_guard": {
-          "passed": false,
-          "decision": "blocked_previous_prediction",
-          "validated_dependency": false,
-          "strong_condition_count": 1,
-          "required_strong_conditions": 2
-        },
-        "reasons": [
-          "昨日預測號未達極強重入門檻",
-          "遺漏補償",
-          "馬可夫轉移"
-        ],
-        "stability_count": 0,
-        "stability_rate": 0.0
-      },
-      {
-        "number": 32,
-        "score": 0.012,
-        "confidence_index": 50.6,
-        "omission": 2,
-        "repeat_guard": null,
-        "previous_prediction_guard": {
-          "passed": false,
-          "decision": "blocked_previous_prediction",
-          "validated_dependency": false,
-          "strong_condition_count": 0,
-          "required_strong_conditions": 2
-        },
-        "reasons": [
-          "昨日預測號未達極強重入門檻",
-          "時間序列動能",
-          "神經網路綜合"
-        ],
-        "stability_count": 0,
-        "stability_rate": 0.0
-      },
-      {
-        "number": 6,
-        "score": 0.0115,
-        "confidence_index": 50.6,
-        "omission": 10,
-        "repeat_guard": null,
-        "previous_prediction_guard": {
-          "passed": false,
-          "decision": "blocked_previous_prediction",
-          "validated_dependency": false,
-          "strong_condition_count": 0,
-          "required_strong_conditions": 2
-        },
-        "reasons": [
-          "昨日預測號未達極強重入門檻"
-        ],
-        "stability_count": 0,
-        "stability_rate": 0.0
-      },
-      {
-        "number": 24,
-        "score": 0.0106,
-        "confidence_index": 50.5,
-        "omission": 22,
-        "repeat_guard": null,
-        "previous_prediction_guard": {
-          "passed": false,
-          "decision": "blocked_previous_prediction",
-          "validated_dependency": false,
-          "strong_condition_count": 1,
-          "required_strong_conditions": 2
-        },
-        "reasons": [
-          "昨日預測號未達極強重入門檻",
-          "遺漏補償",
-          "尾數區間"
-        ],
-        "stability_count": 0,
-        "stability_rate": 0.0
-      },
-      {
-        "number": 34,
-        "score": 0.0101,
-        "confidence_index": 50.5,
-        "omission": 30,
-        "repeat_guard": null,
-        "previous_prediction_guard": {
-          "passed": false,
-          "decision": "blocked_previous_prediction",
-          "validated_dependency": false,
-          "strong_condition_count": 1,
-          "required_strong_conditions": 2
-        },
-        "reasons": [
-          "昨日預測號未達極強重入門檻",
-          "遺漏補償"
-        ],
-        "stability_count": 0,
-        "stability_rate": 0.0
-      },
-      {
-        "number": 16,
-        "score": 0.0099,
-        "confidence_index": 50.5,
         "omission": 12,
         "repeat_guard": null,
         "previous_prediction_guard": {
@@ -1383,18 +1251,10 @@
       },
       {
         "number": 10,
-        "score": 0.0001,
-        "confidence_index": 50.0,
-        "omission": 0,
-        "repeat_guard": {
-          "sample": 101,
-          "repeat_hits": 17,
-          "repeat_rate": 0.1683,
-          "baseline": 0.1282,
-          "historical_support": true,
-          "passed": false,
-          "decision": "watch_only_not_main"
-        },
+        "score": 0.013,
+        "confidence_index": 50.6,
+        "omission": 1,
+        "repeat_guard": null,
         "previous_prediction_guard": {
           "passed": false,
           "decision": "blocked_previous_prediction",
@@ -1404,9 +1264,175 @@
         },
         "reasons": [
           "昨日預測號未達極強重入門檻",
+          "馬可夫轉移",
           "時間序列動能",
-          "日期牌",
-          "連莊觀察不主推"
+          "日期牌"
+        ],
+        "stability_count": 0,
+        "stability_rate": 0.0
+      },
+      {
+        "number": 6,
+        "score": 0.0118,
+        "confidence_index": 50.6,
+        "omission": 11,
+        "repeat_guard": null,
+        "previous_prediction_guard": {
+          "passed": false,
+          "decision": "blocked_previous_prediction",
+          "validated_dependency": false,
+          "strong_condition_count": 0,
+          "required_strong_conditions": 2
+        },
+        "reasons": [
+          "昨日預測號未達極強重入門檻",
+          "遺漏補償",
+          "共現關聯"
+        ],
+        "stability_count": 0,
+        "stability_rate": 0.0
+      },
+      {
+        "number": 38,
+        "score": 0.0115,
+        "confidence_index": 50.6,
+        "omission": 1,
+        "repeat_guard": null,
+        "previous_prediction_guard": {
+          "passed": false,
+          "decision": "blocked_previous_prediction",
+          "validated_dependency": false,
+          "strong_condition_count": 0,
+          "required_strong_conditions": 2
+        },
+        "reasons": [
+          "昨日預測號未達極強重入門檻",
+          "共現關聯"
+        ],
+        "stability_count": 0,
+        "stability_rate": 0.0
+      },
+      {
+        "number": 21,
+        "score": 0.011,
+        "confidence_index": 50.5,
+        "omission": 9,
+        "repeat_guard": null,
+        "previous_prediction_guard": {
+          "passed": false,
+          "decision": "blocked_previous_prediction",
+          "validated_dependency": false,
+          "strong_condition_count": 0,
+          "required_strong_conditions": 2
+        },
+        "reasons": [
+          "昨日預測號未達極強重入門檻",
+          "時間序列動能"
+        ],
+        "stability_count": 0,
+        "stability_rate": 0.0
+      },
+      {
+        "number": 32,
+        "score": 0.0104,
+        "confidence_index": 50.5,
+        "omission": 3,
+        "repeat_guard": null,
+        "previous_prediction_guard": {
+          "passed": false,
+          "decision": "blocked_previous_prediction",
+          "validated_dependency": false,
+          "strong_condition_count": 0,
+          "required_strong_conditions": 2
+        },
+        "reasons": [
+          "昨日預測號未達極強重入門檻",
+          "時間序列動能"
+        ],
+        "stability_count": 0,
+        "stability_rate": 0.0
+      },
+      {
+        "number": 11,
+        "score": 0.0099,
+        "confidence_index": 50.5,
+        "omission": 26,
+        "repeat_guard": null,
+        "previous_prediction_guard": {
+          "passed": false,
+          "decision": "blocked_previous_prediction",
+          "validated_dependency": false,
+          "strong_condition_count": 1,
+          "required_strong_conditions": 2
+        },
+        "reasons": [
+          "昨日預測號未達極強重入門檻",
+          "遺漏補償",
+          "尾數區間"
+        ],
+        "stability_count": 0,
+        "stability_rate": 0.0
+      },
+      {
+        "number": 16,
+        "score": 0.009,
+        "confidence_index": 50.4,
+        "omission": 13,
+        "repeat_guard": null,
+        "previous_prediction_guard": {
+          "passed": false,
+          "decision": "blocked_previous_prediction",
+          "validated_dependency": false,
+          "strong_condition_count": 1,
+          "required_strong_conditions": 2
+        },
+        "reasons": [
+          "昨日預測號未達極強重入門檻",
+          "遺漏補償",
+          "共現關聯",
+          "尾數區間"
+        ],
+        "stability_count": 0,
+        "stability_rate": 0.0
+      },
+      {
+        "number": 34,
+        "score": 0.0086,
+        "confidence_index": 50.4,
+        "omission": 31,
+        "repeat_guard": null,
+        "previous_prediction_guard": {
+          "passed": false,
+          "decision": "blocked_previous_prediction",
+          "validated_dependency": false,
+          "strong_condition_count": 1,
+          "required_strong_conditions": 2
+        },
+        "reasons": [
+          "昨日預測號未達極強重入門檻",
+          "遺漏補償",
+          "馬可夫轉移"
+        ],
+        "stability_count": 0,
+        "stability_rate": 0.0
+      },
+      {
+        "number": 24,
+        "score": 0.0082,
+        "confidence_index": 50.4,
+        "omission": 23,
+        "repeat_guard": null,
+        "previous_prediction_guard": {
+          "passed": false,
+          "decision": "blocked_previous_prediction",
+          "validated_dependency": false,
+          "strong_condition_count": 1,
+          "required_strong_conditions": 2
+        },
+        "reasons": [
+          "昨日預測號未達極強重入門檻",
+          "遺漏補償",
+          "尾數區間"
         ],
         "stability_count": 0,
         "stability_rate": 0.0
@@ -1418,8 +1444,8 @@
         "omission": 0,
         "repeat_guard": {
           "sample": 110,
-          "repeat_hits": 13,
-          "repeat_rate": 0.1182,
+          "repeat_hits": 14,
+          "repeat_rate": 0.1273,
           "baseline": 0.1282,
           "historical_support": false,
           "passed": false,
@@ -1434,34 +1460,7 @@
         },
         "reasons": [
           "昨日預測號未達極強重入門檻",
-          "連莊守門未通過"
-        ],
-        "stability_count": 0,
-        "stability_rate": 0.0
-      },
-      {
-        "number": 38,
-        "score": 0.0,
-        "confidence_index": 50.0,
-        "omission": 0,
-        "repeat_guard": {
-          "sample": 85,
-          "repeat_hits": 10,
-          "repeat_rate": 0.1176,
-          "baseline": 0.1282,
-          "historical_support": false,
-          "passed": false,
-          "decision": "watch_only_not_main"
-        },
-        "previous_prediction_guard": {
-          "passed": false,
-          "decision": "blocked_previous_prediction",
-          "validated_dependency": false,
-          "strong_condition_count": 0,
-          "required_strong_conditions": 2
-        },
-        "reasons": [
-          "昨日預測號未達極強重入門檻",
+          "尾數區間",
           "連莊守門未通過"
         ],
         "stability_count": 0,
@@ -1476,10 +1475,10 @@
         "target_precision_rate": 0.95,
         "goal_label": "獨支精準1中1",
         "numbers": [
-          13
+          28
         ],
-        "score_sum": 0.9706,
-        "avg_score": 0.9706,
+        "score_sum": 0.944,
+        "avg_score": 0.944,
         "theoretical_probability": {
           "hit_goal": 1,
           "pool_size": 1,
@@ -1487,10 +1486,10 @@
           "odds_1_in": 7.8
         },
         "zones": {
-          "11-20": 1
+          "21-30": 1
         },
         "tails": {
-          "3": 1
+          "8": 1
         }
       },
       "two_hit_one": {
@@ -1501,10 +1500,10 @@
         "goal_label": "2中1~2",
         "numbers": [
           9,
-          13
+          28
         ],
-        "score_sum": 1.9022,
-        "avg_score": 0.9511,
+        "score_sum": 1.8238,
+        "avg_score": 0.9119,
         "theoretical_probability": {
           "hit_goal": 1,
           "pool_size": 2,
@@ -1513,11 +1512,11 @@
         },
         "zones": {
           "01-10": 1,
-          "11-20": 1
+          "21-30": 1
         },
         "tails": {
           "9": 1,
-          "3": 1
+          "8": 1
         }
       },
       "three_hit_two": {
@@ -1527,12 +1526,12 @@
         "target_precision_rate": 0.95,
         "goal_label": "3中2~3",
         "numbers": [
+          4,
           9,
-          13,
           28
         ],
-        "score_sum": 2.7902,
-        "avg_score": 0.9301,
+        "score_sum": 2.6666,
+        "avg_score": 0.8889,
         "theoretical_probability": {
           "hit_goal": 2,
           "pool_size": 3,
@@ -1540,13 +1539,12 @@
           "odds_1_in": 26.11
         },
         "zones": {
-          "01-10": 1,
-          "11-20": 1,
+          "01-10": 2,
           "21-30": 1
         },
         "tails": {
+          "4": 1,
           "9": 1,
-          "3": 1,
           "8": 1
         }
       },
@@ -1559,12 +1557,12 @@
         "numbers": [
           4,
           9,
-          13,
           15,
+          17,
           28
         ],
-        "score_sum": 4.4261,
-        "avg_score": 0.8852,
+        "score_sum": 4.2079,
+        "avg_score": 0.8416,
         "theoretical_probability": {
           "hit_goal": 2,
           "pool_size": 5,
@@ -1579,8 +1577,8 @@
         "tails": {
           "4": 1,
           "9": 1,
-          "3": 1,
           "5": 1,
+          "7": 1,
           "8": 1
         }
       },
@@ -1594,15 +1592,15 @@
           2,
           4,
           9,
-          13,
           15,
+          17,
+          18,
           25,
           28,
-          37,
           39
         ],
-        "score_sum": 7.4896,
-        "avg_score": 0.8322,
+        "score_sum": 7.1445,
+        "avg_score": 0.7938,
         "theoretical_probability": {
           "hit_goal": 3,
           "pool_size": 9,
@@ -1611,102 +1609,101 @@
         },
         "zones": {
           "01-10": 3,
-          "11-20": 2,
+          "11-20": 3,
           "21-30": 2,
-          "31-39": 2
+          "31-39": 1
         },
         "tails": {
           "2": 1,
           "4": 1,
           "9": 2,
-          "3": 1,
           "5": 2,
-          "8": 1,
-          "7": 1
+          "7": 1,
+          "8": 2
         },
         "wheel_tickets": [
           [
             2,
             4,
-            13,
             15,
+            17,
             39
           ],
           [
             2,
+            9,
+            18,
             25,
-            28,
-            37,
             39
           ],
           [
             4,
             9,
-            13,
+            17,
             25,
-            37
-          ],
-          [
-            2,
-            9,
-            15,
-            28,
-            37
-          ],
-          [
-            4,
-            9,
-            13,
-            28,
-            39
+            28
           ],
           [
             4,
             15,
-            25,
+            18,
             28,
             39
           ],
           [
             2,
             9,
-            13,
             15,
+            17,
+            28
+          ],
+          [
+            2,
+            15,
+            17,
+            18,
             25
           ],
           [
-            2,
-            4,
-            13,
-            28,
-            37
-          ],
-          [
             4,
             9,
             15,
-            37,
-            39
-          ],
-          [
-            9,
-            13,
             25,
-            28,
             39
           ],
           [
-            13,
-            15,
+            9,
+            17,
+            18,
             28,
-            37,
             39
           ],
           [
             2,
             4,
-            9,
+            18,
             25,
+            28
+          ],
+          [
+            2,
+            17,
+            25,
+            28,
+            39
+          ],
+          [
+            2,
+            4,
+            9,
+            15,
+            18
+          ],
+          [
+            2,
+            4,
+            17,
+            18,
             39
           ]
         ],
@@ -1721,97 +1718,97 @@
   "aerospace_assurance": {
     "engine_version": "aerospace_assurance_v1",
     "principle": "fail_closed_redundant_verified_deterministic",
-    "input_fingerprint_sha256": "7982ed68307d793e64817469df1dd718db3e73ff6c19af7805c81ca4b9c4e172",
-    "output_fingerprint_sha256": "061362873278d2d3087e23fcef9ed3730a837950f2d43ee682bffa03abe11c9c",
+    "input_fingerprint_sha256": "34684404543b9790454840d32cb98cc94bdb7751c5ee39fbeaf07039f0346b40",
+    "output_fingerprint_sha256": "60137e1155f7397dc905a659d4809d0f23596d3a8f243eda265811300e6c36c4",
     "input_invariants": {
       "passed": true,
-      "checked_draws": 12016,
+      "checked_draws": 12017,
       "failure_count": 0,
       "failures": []
     },
     "redundant_channel_audit": {
       "channels": {
         "primary_industrial": [
-          13,
-          9,
           28,
+          9,
           4,
-          39,
-          15,
-          17,
           18,
-          25,
-          8
+          17,
+          15,
+          2,
+          8,
+          39,
+          27
         ],
         "markov_chain": [
-          11,
-          17,
-          25,
-          20,
-          32,
+          12,
+          4,
+          26,
+          27,
+          2,
+          7,
           10,
-          13,
-          39,
-          22,
-          4
+          34,
+          33,
+          36
         ],
         "time_series": [
-          28,
           7,
+          3,
+          28,
           32,
           10,
-          3,
           1,
-          21,
-          17,
           20,
+          21,
+          29,
           8
         ],
         "neural_network": [
-          17,
-          13,
           28,
+          9,
           5,
-          39,
-          20,
-          37,
+          26,
+          4,
+          17,
           31,
-          1,
-          25
+          18,
+          8,
+          20
         ]
       },
       "primary_top10": [
-        13,
-        9,
         28,
+        9,
         4,
-        39,
-        15,
-        17,
         18,
-        25,
-        8
+        17,
+        15,
+        2,
+        8,
+        39,
+        27
       ],
       "secondary_consensus_top10": [
-        17,
-        13,
-        20,
-        25,
-        28,
-        39,
-        1,
         4,
         8,
-        10
+        28,
+        2,
+        7,
+        9,
+        10,
+        17,
+        18,
+        20
       ],
       "overlap": [
+        2,
         4,
         8,
-        13,
+        9,
         17,
-        25,
-        28,
-        39
+        18,
+        28
       ],
       "overlap_count": 7,
       "jaccard": 0.5385,
@@ -1820,84 +1817,84 @@
     "uncertainty_audit": {
       "method": "deterministic_score_perturbation_monte_carlo",
       "simulations": 1200,
-      "seed": 8755821657307576638,
-      "top10_retention": 1.0,
+      "seed": 3776343072933910416,
+      "top10_retention": 0.9,
       "status": "stable",
       "numbers": [
+        {
+          "number": 4,
+          "base_rank": 3,
+          "top10_rate": 1.0
+        },
         {
           "number": 9,
           "base_rank": 2,
           "top10_rate": 1.0
         },
         {
-          "number": 13,
+          "number": 28,
           "base_rank": 1,
           "top10_rate": 1.0
         },
         {
-          "number": 4,
+          "number": 18,
           "base_rank": 4,
-          "top10_rate": 0.9933
+          "top10_rate": 0.9992
         },
         {
-          "number": 28,
-          "base_rank": 3,
-          "top10_rate": 0.9783
+          "number": 17,
+          "base_rank": 5,
+          "top10_rate": 0.9867
         },
         {
           "number": 15,
           "base_rank": 6,
-          "top10_rate": 0.8867
-        },
-        {
-          "number": 25,
-          "base_rank": 9,
-          "top10_rate": 0.8333
-        },
-        {
-          "number": 39,
-          "base_rank": 5,
-          "top10_rate": 0.7742
-        },
-        {
-          "number": 18,
-          "base_rank": 8,
-          "top10_rate": 0.7675
-        },
-        {
-          "number": 17,
-          "base_rank": 7,
-          "top10_rate": 0.7567
-        },
-        {
-          "number": 8,
-          "base_rank": 10,
-          "top10_rate": 0.7033
+          "top10_rate": 0.9492
         },
         {
           "number": 2,
-          "base_rank": 11,
-          "top10_rate": 0.515
+          "base_rank": 7,
+          "top10_rate": 0.9
         },
         {
-          "number": 29,
-          "base_rank": 12,
-          "top10_rate": 0.3608
+          "number": 8,
+          "base_rank": 8,
+          "top10_rate": 0.8925
         },
         {
-          "number": 37,
-          "base_rank": 13,
-          "top10_rate": 0.3017
-        },
-        {
-          "number": 3,
-          "base_rank": 17,
-          "top10_rate": 0.0517
+          "number": 39,
+          "base_rank": 9,
+          "top10_rate": 0.7042
         },
         {
           "number": 27,
+          "base_rank": 10,
+          "top10_rate": 0.5425
+        },
+        {
+          "number": 29,
+          "base_rank": 11,
+          "top10_rate": 0.5175
+        },
+        {
+          "number": 25,
+          "base_rank": 12,
+          "top10_rate": 0.3775
+        },
+        {
+          "number": 12,
+          "base_rank": 13,
+          "top10_rate": 0.0583
+        },
+        {
+          "number": 36,
           "base_rank": 14,
-          "top10_rate": 0.0317
+          "top10_rate": 0.0442
+        },
+        {
+          "number": 1,
+          "base_rank": 17,
+          "top10_rate": 0.0075
         }
       ]
     },
@@ -1916,42 +1913,10 @@
   },
   "candidates": [
     {
-      "number": 13,
-      "score": 0.9706,
-      "confidence_index": 97.6,
-      "omission": 12,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "神經網路綜合",
-        "尾數區間",
-        "中期穩定"
-      ],
-      "stability_count": 5,
-      "stability_rate": 1.0
-    },
-    {
-      "number": 9,
-      "score": 0.9316,
-      "confidence_index": 95.6,
-      "omission": 6,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "共現關聯",
-        "神經網路綜合",
-        "中期穩定",
-        "穩定共識"
-      ],
-      "stability_count": 5,
-      "stability_rate": 1.0
-    },
-    {
       "number": 28,
-      "score": 0.888,
-      "confidence_index": 93.5,
-      "omission": 1,
+      "score": 0.944,
+      "confidence_index": 96.3,
+      "omission": 2,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
@@ -1960,14 +1925,14 @@
         "尾數區間",
         "中期穩定"
       ],
-      "stability_count": 3,
-      "stability_rate": 0.6
+      "stability_count": 4,
+      "stability_rate": 0.8
     },
     {
-      "number": 4,
-      "score": 0.842,
-      "confidence_index": 91.3,
-      "omission": 10,
+      "number": 9,
+      "score": 0.8798,
+      "confidence_index": 93.1,
+      "omission": 7,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
@@ -1980,93 +1945,63 @@
       "stability_rate": 1.0
     },
     {
-      "number": 39,
-      "score": 0.7963,
-      "confidence_index": 89.0,
-      "omission": 3,
+      "number": 4,
+      "score": 0.8428,
+      "confidence_index": 91.3,
+      "omission": 11,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "遺漏補償",
+        "共現關聯",
+        "馬可夫轉移",
+        "神經網路綜合"
+      ],
+      "stability_count": 5,
+      "stability_rate": 1.0
+    },
+    {
+      "number": 18,
+      "score": 0.8116,
+      "confidence_index": 89.8,
+      "omission": 4,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
         "共現關聯",
         "神經網路綜合",
-        "日期牌"
-      ],
-      "stability_count": 3,
-      "stability_rate": 0.6
-    },
-    {
-      "number": 15,
-      "score": 0.7939,
-      "confidence_index": 88.9,
-      "omission": 16,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "神經網路綜合",
-        "穩定共識"
+        "尾數區間",
+        "中期穩定"
       ],
       "stability_count": 5,
       "stability_rate": 1.0
     },
     {
       "number": 17,
-      "score": 0.792,
-      "confidence_index": 88.8,
-      "omission": 2,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "馬可夫轉移",
-        "時間序列動能",
-        "神經網路綜合",
-        "尾數區間"
-      ],
-      "stability_count": 3,
-      "stability_rate": 0.6
-    },
-    {
-      "number": 18,
-      "score": 0.7864,
-      "confidence_index": 88.5,
+      "score": 0.7948,
+      "confidence_index": 88.9,
       "omission": 3,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
+        "共現關聯",
         "神經網路綜合",
         "尾數區間",
-        "中期穩定",
-        "日期牌"
+        "中期穩定"
       ],
       "stability_count": 4,
       "stability_rate": 0.8
     },
     {
-      "number": 25,
-      "score": 0.7831,
-      "confidence_index": 88.4,
-      "omission": 4,
+      "number": 15,
+      "score": 0.7465,
+      "confidence_index": 86.6,
+      "omission": 17,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
-        "馬可夫轉移",
-        "神經網路綜合",
-        "尾數區間",
-        "日期牌"
-      ],
-      "stability_count": 5,
-      "stability_rate": 1.0
-    },
-    {
-      "number": 8,
-      "score": 0.7666,
-      "confidence_index": 87.6,
-      "omission": 7,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "時間序列動能",
-        "神經網路綜合",
+        "遺漏補償",
+        "共現關聯",
         "尾數區間",
         "穩定共識"
       ],
@@ -2075,29 +2010,224 @@
     },
     {
       "number": 2,
-      "score": 0.7529,
-      "confidence_index": 86.9,
-      "omission": 4,
+      "score": 0.7436,
+      "confidence_index": 86.4,
+      "omission": 5,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
-        "神經網路綜合",
+        "馬可夫轉移",
         "穩定共識"
       ],
       "stability_count": 4,
       "stability_rate": 0.8
     },
     {
+      "number": 8,
+      "score": 0.728,
+      "confidence_index": 85.7,
+      "omission": 8,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "神經網路綜合",
+        "尾數區間",
+        "穩定共識"
+      ],
+      "stability_count": 5,
+      "stability_rate": 1.0
+    },
+    {
+      "number": 39,
+      "score": 0.7132,
+      "confidence_index": 84.9,
+      "omission": 4,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "工業級綜合分數",
+        "穩定共識"
+      ],
+      "stability_count": 4,
+      "stability_rate": 0.8
+    },
+    {
+      "number": 27,
+      "score": 0.6939,
+      "confidence_index": 84.0,
+      "omission": 15,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "遺漏補償",
+        "共現關聯",
+        "馬可夫轉移",
+        "尾數區間"
+      ],
+      "stability_count": 4,
+      "stability_rate": 0.8
+    },
+    {
       "number": 29,
-      "score": 0.7348,
-      "confidence_index": 86.0,
+      "score": 0.6863,
+      "confidence_index": 83.6,
+      "omission": 4,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "共現關聯",
+        "時間序列動能",
+        "尾數區間",
+        "穩定共識"
+      ],
+      "stability_count": 4,
+      "stability_rate": 0.8
+    },
+    {
+      "number": 25,
+      "score": 0.6682,
+      "confidence_index": 82.7,
+      "omission": 5,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "尾數區間",
+        "穩定共識"
+      ],
+      "stability_count": 4,
+      "stability_rate": 0.8
+    },
+    {
+      "number": 12,
+      "score": 0.5757,
+      "confidence_index": 78.2,
+      "omission": 18,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "遺漏補償",
+        "馬可夫轉移",
+        "日期牌"
+      ],
+      "stability_count": 3,
+      "stability_rate": 0.6
+    },
+    {
+      "number": 36,
+      "score": 0.5435,
+      "confidence_index": 76.6,
+      "omission": 2,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "馬可夫轉移"
+      ],
+      "stability_count": 2,
+      "stability_rate": 0.4
+    },
+    {
+      "number": 20,
+      "score": 0.4932,
+      "confidence_index": 74.2,
+      "omission": 19,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "遺漏補償",
+        "共現關聯",
+        "時間序列動能",
+        "神經網路綜合"
+      ],
+      "stability_count": 2,
+      "stability_rate": 0.4
+    },
+    {
+      "number": 22,
+      "score": 0.4831,
+      "confidence_index": 73.7,
+      "omission": 2,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "工業級綜合分數"
+      ],
+      "stability_count": 2,
+      "stability_rate": 0.4
+    },
+    {
+      "number": 1,
+      "score": 0.4609,
+      "confidence_index": 72.6,
       "omission": 3,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
         "時間序列動能",
-        "神經網路綜合",
+        "日期牌"
+      ],
+      "stability_count": 1,
+      "stability_rate": 0.2
+    },
+    {
+      "number": 33,
+      "score": 0.4254,
+      "confidence_index": 70.8,
+      "omission": 14,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "遺漏補償",
+        "共現關聯",
+        "馬可夫轉移"
+      ],
+      "stability_count": 1,
+      "stability_rate": 0.2
+    },
+    {
+      "number": 30,
+      "score": 0.3668,
+      "confidence_index": 68.0,
+      "omission": 1,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "工業級綜合分數"
+      ],
+      "stability_count": 1,
+      "stability_rate": 0.2
+    },
+    {
+      "number": 35,
+      "score": 0.1953,
+      "confidence_index": 59.6,
+      "omission": 1,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "工業級綜合分數"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 13,
+      "score": 0.2547,
+      "confidence_index": 62.5,
+      "omission": 0,
+      "repeat_guard": {
+        "sample": 101,
+        "repeat_hits": 18,
+        "repeat_rate": 0.1782,
+        "baseline": 0.1282,
+        "historical_support": true,
+        "passed": false,
+        "decision": "watch_only_not_main"
+      },
+      "previous_prediction_guard": null,
+      "reasons": [
         "尾數區間",
+        "中期穩定",
+        "連莊觀察不主推",
         "穩定共識"
       ],
       "stability_count": 4,
@@ -2105,158 +2235,60 @@
     },
     {
       "number": 37,
-      "score": 0.7312,
-      "confidence_index": 85.8,
-      "omission": 12,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "神經網路綜合",
-        "日期牌",
-        "穩定共識"
-      ],
-      "stability_count": 5,
-      "stability_rate": 1.0
-    },
-    {
-      "number": 27,
-      "score": 0.6631,
-      "confidence_index": 82.5,
-      "omission": 14,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "尾數區間",
-        "日期牌",
-        "穩定共識"
-      ],
-      "stability_count": 4,
-      "stability_rate": 0.8
-    },
-    {
-      "number": 20,
-      "score": 0.6388,
-      "confidence_index": 81.3,
-      "omission": 18,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "馬可夫轉移",
-        "時間序列動能",
-        "神經網路綜合"
-      ],
-      "stability_count": 4,
-      "stability_rate": 0.8
-    },
-    {
-      "number": 22,
-      "score": 0.626,
-      "confidence_index": 80.7,
-      "omission": 1,
-      "repeat_guard": null,
+      "score": 0.2427,
+      "confidence_index": 61.9,
+      "omission": 0,
+      "repeat_guard": {
+        "sample": 94,
+        "repeat_hits": 10,
+        "repeat_rate": 0.1064,
+        "baseline": 0.1282,
+        "historical_support": false,
+        "passed": false,
+        "decision": "watch_only_not_main"
+      },
       "previous_prediction_guard": null,
       "reasons": [
         "共現關聯",
-        "日期牌"
+        "日期牌",
+        "連莊守門未通過",
+        "穩定共識"
       ],
-      "stability_count": 3,
-      "stability_rate": 0.6
+      "stability_count": 4,
+      "stability_rate": 0.8
     },
     {
       "number": 3,
-      "score": 0.6135,
-      "confidence_index": 80.1,
-      "omission": 1,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "共現關聯",
-        "時間序列動能",
-        "神經網路綜合"
-      ],
-      "stability_count": 2,
-      "stability_rate": 0.4
-    },
-    {
-      "number": 36,
-      "score": 0.561,
-      "confidence_index": 77.5,
-      "omission": 1,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "工業級綜合分數"
-      ],
-      "stability_count": 3,
-      "stability_rate": 0.6
-    },
-    {
-      "number": 12,
-      "score": 0.4715,
-      "confidence_index": 73.1,
-      "omission": 17,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "日期牌"
-      ],
-      "stability_count": 2,
-      "stability_rate": 0.4
-    },
-    {
-      "number": 1,
-      "score": 0.3972,
-      "confidence_index": 69.5,
-      "omission": 2,
-      "repeat_guard": null,
+      "score": 0.1351,
+      "confidence_index": 56.6,
+      "omission": 0,
+      "repeat_guard": {
+        "sample": 94,
+        "repeat_hits": 13,
+        "repeat_rate": 0.1383,
+        "baseline": 0.1282,
+        "historical_support": false,
+        "passed": false,
+        "decision": "watch_only_not_main"
+      },
       "previous_prediction_guard": null,
       "reasons": [
         "時間序列動能",
-        "神經網路綜合"
+        "尾數區間",
+        "連莊守門未通過"
       ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 33,
-      "score": 0.3624,
-      "confidence_index": 67.8,
-      "omission": 13,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "共現關聯"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
+      "stability_count": 2,
+      "stability_rate": 0.4
     },
     {
       "number": 7,
-      "score": 0.3465,
-      "confidence_index": 67.0,
-      "omission": 2,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "時間序列動能"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 30,
-      "score": 0.071,
-      "confidence_index": 53.5,
+      "score": 0.0183,
+      "confidence_index": 50.9,
       "omission": 0,
       "repeat_guard": {
-        "sample": 84,
-        "repeat_hits": 9,
-        "repeat_rate": 0.1071,
+        "sample": 75,
+        "repeat_hits": 7,
+        "repeat_rate": 0.0933,
         "baseline": 0.1282,
         "historical_support": false,
         "passed": false,
@@ -2264,27 +2296,9 @@
       },
       "previous_prediction_guard": null,
       "reasons": [
-        "連莊守門未通過"
-      ],
-      "stability_count": 1,
-      "stability_rate": 0.2
-    },
-    {
-      "number": 35,
-      "score": 0.0086,
-      "confidence_index": 50.4,
-      "omission": 0,
-      "repeat_guard": {
-        "sample": 88,
-        "repeat_hits": 9,
-        "repeat_rate": 0.1023,
-        "baseline": 0.1282,
-        "historical_support": false,
-        "passed": false,
-        "decision": "watch_only_not_main"
-      },
-      "previous_prediction_guard": null,
-      "reasons": [
+        "馬可夫轉移",
+        "時間序列動能",
+        "尾數區間",
         "連莊守門未通過"
       ],
       "stability_count": 0,
@@ -2292,9 +2306,9 @@
     },
     {
       "number": 5,
-      "score": 0.0171,
+      "score": 0.0161,
       "confidence_index": 50.8,
-      "omission": 7,
+      "omission": 8,
       "repeat_guard": null,
       "previous_prediction_guard": {
         "passed": false,
@@ -2305,7 +2319,6 @@
       },
       "reasons": [
         "昨日預測號未達極強重入門檻",
-        "時間序列動能",
         "神經網路綜合",
         "中期穩定"
       ],
@@ -2314,15 +2327,15 @@
     },
     {
       "number": 31,
-      "score": 0.0169,
+      "score": 0.0159,
       "confidence_index": 50.8,
-      "omission": 4,
+      "omission": 5,
       "repeat_guard": null,
       "previous_prediction_guard": {
         "passed": false,
         "decision": "blocked_previous_prediction",
         "validated_dependency": false,
-        "strong_condition_count": 0,
+        "strong_condition_count": 1,
         "required_strong_conditions": 2
       },
       "reasons": [
@@ -2335,30 +2348,8 @@
       "stability_rate": 0.0
     },
     {
-      "number": 23,
+      "number": 26,
       "score": 0.0145,
-      "confidence_index": 50.7,
-      "omission": 2,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 0,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "共現關聯",
-        "時間序列動能",
-        "尾數區間"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 21,
-      "score": 0.0143,
       "confidence_index": 50.7,
       "omission": 8,
       "repeat_guard": null,
@@ -2371,7 +2362,7 @@
       },
       "reasons": [
         "昨日預測號未達極強重入門檻",
-        "時間序列動能",
+        "馬可夫轉移",
         "神經網路綜合",
         "尾數區間"
       ],
@@ -2379,10 +2370,10 @@
       "stability_rate": 0.0
     },
     {
-      "number": 26,
-      "score": 0.014,
+      "number": 23,
+      "score": 0.0144,
       "confidence_index": 50.7,
-      "omission": 7,
+      "omission": 3,
       "repeat_guard": null,
       "previous_prediction_guard": {
         "passed": false,
@@ -2393,8 +2384,8 @@
       },
       "reasons": [
         "昨日預測號未達極強重入門檻",
-        "神經網路綜合",
-        "尾數區間"
+        "尾數區間",
+        "日期牌"
       ],
       "stability_count": 0,
       "stability_rate": 0.0
@@ -2403,130 +2394,6 @@
       "number": 19,
       "score": 0.014,
       "confidence_index": 50.7,
-      "omission": 11,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 1,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "遺漏補償",
-        "共現關聯",
-        "神經網路綜合"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 11,
-      "score": 0.0122,
-      "confidence_index": 50.6,
-      "omission": 25,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 1,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "遺漏補償",
-        "馬可夫轉移"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 32,
-      "score": 0.012,
-      "confidence_index": 50.6,
-      "omission": 2,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 0,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "時間序列動能",
-        "神經網路綜合"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 6,
-      "score": 0.0115,
-      "confidence_index": 50.6,
-      "omission": 10,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 0,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 24,
-      "score": 0.0106,
-      "confidence_index": 50.5,
-      "omission": 22,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 1,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "遺漏補償",
-        "尾數區間"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 34,
-      "score": 0.0101,
-      "confidence_index": 50.5,
-      "omission": 30,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 1,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "遺漏補償"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 16,
-      "score": 0.0099,
-      "confidence_index": 50.5,
       "omission": 12,
       "repeat_guard": null,
       "previous_prediction_guard": {
@@ -2547,18 +2414,10 @@
     },
     {
       "number": 10,
-      "score": 0.0001,
-      "confidence_index": 50.0,
-      "omission": 0,
-      "repeat_guard": {
-        "sample": 101,
-        "repeat_hits": 17,
-        "repeat_rate": 0.1683,
-        "baseline": 0.1282,
-        "historical_support": true,
-        "passed": false,
-        "decision": "watch_only_not_main"
-      },
+      "score": 0.013,
+      "confidence_index": 50.6,
+      "omission": 1,
+      "repeat_guard": null,
       "previous_prediction_guard": {
         "passed": false,
         "decision": "blocked_previous_prediction",
@@ -2568,9 +2427,175 @@
       },
       "reasons": [
         "昨日預測號未達極強重入門檻",
+        "馬可夫轉移",
         "時間序列動能",
-        "日期牌",
-        "連莊觀察不主推"
+        "日期牌"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 6,
+      "score": 0.0118,
+      "confidence_index": 50.6,
+      "omission": 11,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 0,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "遺漏補償",
+        "共現關聯"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 38,
+      "score": 0.0115,
+      "confidence_index": 50.6,
+      "omission": 1,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 0,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "共現關聯"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 21,
+      "score": 0.011,
+      "confidence_index": 50.5,
+      "omission": 9,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 0,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "時間序列動能"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 32,
+      "score": 0.0104,
+      "confidence_index": 50.5,
+      "omission": 3,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 0,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "時間序列動能"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 11,
+      "score": 0.0099,
+      "confidence_index": 50.5,
+      "omission": 26,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 1,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "遺漏補償",
+        "尾數區間"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 16,
+      "score": 0.009,
+      "confidence_index": 50.4,
+      "omission": 13,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 1,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "遺漏補償",
+        "共現關聯",
+        "尾數區間"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 34,
+      "score": 0.0086,
+      "confidence_index": 50.4,
+      "omission": 31,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 1,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "遺漏補償",
+        "馬可夫轉移"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 24,
+      "score": 0.0082,
+      "confidence_index": 50.4,
+      "omission": 23,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 1,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "遺漏補償",
+        "尾數區間"
       ],
       "stability_count": 0,
       "stability_rate": 0.0
@@ -2582,8 +2607,8 @@
       "omission": 0,
       "repeat_guard": {
         "sample": 110,
-        "repeat_hits": 13,
-        "repeat_rate": 0.1182,
+        "repeat_hits": 14,
+        "repeat_rate": 0.1273,
         "baseline": 0.1282,
         "historical_support": false,
         "passed": false,
@@ -2598,34 +2623,7 @@
       },
       "reasons": [
         "昨日預測號未達極強重入門檻",
-        "連莊守門未通過"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 38,
-      "score": 0.0,
-      "confidence_index": 50.0,
-      "omission": 0,
-      "repeat_guard": {
-        "sample": 85,
-        "repeat_hits": 10,
-        "repeat_rate": 0.1176,
-        "baseline": 0.1282,
-        "historical_support": false,
-        "passed": false,
-        "decision": "watch_only_not_main"
-      },
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 0,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
+        "尾數區間",
         "連莊守門未通過"
       ],
       "stability_count": 0,
@@ -2634,42 +2632,10 @@
   ],
   "official_candidates": [
     {
-      "number": 13,
-      "score": 0.9706,
-      "confidence_index": 97.6,
-      "omission": 12,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "神經網路綜合",
-        "尾數區間",
-        "中期穩定"
-      ],
-      "stability_count": 5,
-      "stability_rate": 1.0
-    },
-    {
-      "number": 9,
-      "score": 0.9316,
-      "confidence_index": 95.6,
-      "omission": 6,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "共現關聯",
-        "神經網路綜合",
-        "中期穩定",
-        "穩定共識"
-      ],
-      "stability_count": 5,
-      "stability_rate": 1.0
-    },
-    {
       "number": 28,
-      "score": 0.888,
-      "confidence_index": 93.5,
-      "omission": 1,
+      "score": 0.944,
+      "confidence_index": 96.3,
+      "omission": 2,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
@@ -2678,14 +2644,14 @@
         "尾數區間",
         "中期穩定"
       ],
-      "stability_count": 3,
-      "stability_rate": 0.6
+      "stability_count": 4,
+      "stability_rate": 0.8
     },
     {
-      "number": 4,
-      "score": 0.842,
-      "confidence_index": 91.3,
-      "omission": 10,
+      "number": 9,
+      "score": 0.8798,
+      "confidence_index": 93.1,
+      "omission": 7,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
@@ -2698,93 +2664,63 @@
       "stability_rate": 1.0
     },
     {
-      "number": 39,
-      "score": 0.7963,
-      "confidence_index": 89.0,
-      "omission": 3,
+      "number": 4,
+      "score": 0.8428,
+      "confidence_index": 91.3,
+      "omission": 11,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "遺漏補償",
+        "共現關聯",
+        "馬可夫轉移",
+        "神經網路綜合"
+      ],
+      "stability_count": 5,
+      "stability_rate": 1.0
+    },
+    {
+      "number": 18,
+      "score": 0.8116,
+      "confidence_index": 89.8,
+      "omission": 4,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
         "共現關聯",
         "神經網路綜合",
-        "日期牌"
-      ],
-      "stability_count": 3,
-      "stability_rate": 0.6
-    },
-    {
-      "number": 15,
-      "score": 0.7939,
-      "confidence_index": 88.9,
-      "omission": 16,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "神經網路綜合",
-        "穩定共識"
+        "尾數區間",
+        "中期穩定"
       ],
       "stability_count": 5,
       "stability_rate": 1.0
     },
     {
       "number": 17,
-      "score": 0.792,
-      "confidence_index": 88.8,
-      "omission": 2,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "馬可夫轉移",
-        "時間序列動能",
-        "神經網路綜合",
-        "尾數區間"
-      ],
-      "stability_count": 3,
-      "stability_rate": 0.6
-    },
-    {
-      "number": 18,
-      "score": 0.7864,
-      "confidence_index": 88.5,
+      "score": 0.7948,
+      "confidence_index": 88.9,
       "omission": 3,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
+        "共現關聯",
         "神經網路綜合",
         "尾數區間",
-        "中期穩定",
-        "日期牌"
+        "中期穩定"
       ],
       "stability_count": 4,
       "stability_rate": 0.8
     },
     {
-      "number": 25,
-      "score": 0.7831,
-      "confidence_index": 88.4,
-      "omission": 4,
+      "number": 15,
+      "score": 0.7465,
+      "confidence_index": 86.6,
+      "omission": 17,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
-        "馬可夫轉移",
-        "神經網路綜合",
-        "尾數區間",
-        "日期牌"
-      ],
-      "stability_count": 5,
-      "stability_rate": 1.0
-    },
-    {
-      "number": 8,
-      "score": 0.7666,
-      "confidence_index": 87.6,
-      "omission": 7,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "時間序列動能",
-        "神經網路綜合",
+        "遺漏補償",
+        "共現關聯",
         "尾數區間",
         "穩定共識"
       ],
@@ -2793,29 +2729,224 @@
     },
     {
       "number": 2,
-      "score": 0.7529,
-      "confidence_index": 86.9,
-      "omission": 4,
+      "score": 0.7436,
+      "confidence_index": 86.4,
+      "omission": 5,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
-        "神經網路綜合",
+        "馬可夫轉移",
         "穩定共識"
       ],
       "stability_count": 4,
       "stability_rate": 0.8
     },
     {
+      "number": 8,
+      "score": 0.728,
+      "confidence_index": 85.7,
+      "omission": 8,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "神經網路綜合",
+        "尾數區間",
+        "穩定共識"
+      ],
+      "stability_count": 5,
+      "stability_rate": 1.0
+    },
+    {
+      "number": 39,
+      "score": 0.7132,
+      "confidence_index": 84.9,
+      "omission": 4,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "工業級綜合分數",
+        "穩定共識"
+      ],
+      "stability_count": 4,
+      "stability_rate": 0.8
+    },
+    {
+      "number": 27,
+      "score": 0.6939,
+      "confidence_index": 84.0,
+      "omission": 15,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "遺漏補償",
+        "共現關聯",
+        "馬可夫轉移",
+        "尾數區間"
+      ],
+      "stability_count": 4,
+      "stability_rate": 0.8
+    },
+    {
       "number": 29,
-      "score": 0.7348,
-      "confidence_index": 86.0,
+      "score": 0.6863,
+      "confidence_index": 83.6,
+      "omission": 4,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "共現關聯",
+        "時間序列動能",
+        "尾數區間",
+        "穩定共識"
+      ],
+      "stability_count": 4,
+      "stability_rate": 0.8
+    },
+    {
+      "number": 25,
+      "score": 0.6682,
+      "confidence_index": 82.7,
+      "omission": 5,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "尾數區間",
+        "穩定共識"
+      ],
+      "stability_count": 4,
+      "stability_rate": 0.8
+    },
+    {
+      "number": 12,
+      "score": 0.5757,
+      "confidence_index": 78.2,
+      "omission": 18,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "遺漏補償",
+        "馬可夫轉移",
+        "日期牌"
+      ],
+      "stability_count": 3,
+      "stability_rate": 0.6
+    },
+    {
+      "number": 36,
+      "score": 0.5435,
+      "confidence_index": 76.6,
+      "omission": 2,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "馬可夫轉移"
+      ],
+      "stability_count": 2,
+      "stability_rate": 0.4
+    },
+    {
+      "number": 20,
+      "score": 0.4932,
+      "confidence_index": 74.2,
+      "omission": 19,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "遺漏補償",
+        "共現關聯",
+        "時間序列動能",
+        "神經網路綜合"
+      ],
+      "stability_count": 2,
+      "stability_rate": 0.4
+    },
+    {
+      "number": 22,
+      "score": 0.4831,
+      "confidence_index": 73.7,
+      "omission": 2,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "工業級綜合分數"
+      ],
+      "stability_count": 2,
+      "stability_rate": 0.4
+    },
+    {
+      "number": 1,
+      "score": 0.4609,
+      "confidence_index": 72.6,
       "omission": 3,
       "repeat_guard": null,
       "previous_prediction_guard": null,
       "reasons": [
         "時間序列動能",
-        "神經網路綜合",
+        "日期牌"
+      ],
+      "stability_count": 1,
+      "stability_rate": 0.2
+    },
+    {
+      "number": 33,
+      "score": 0.4254,
+      "confidence_index": 70.8,
+      "omission": 14,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "遺漏補償",
+        "共現關聯",
+        "馬可夫轉移"
+      ],
+      "stability_count": 1,
+      "stability_rate": 0.2
+    },
+    {
+      "number": 30,
+      "score": 0.3668,
+      "confidence_index": 68.0,
+      "omission": 1,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "工業級綜合分數"
+      ],
+      "stability_count": 1,
+      "stability_rate": 0.2
+    },
+    {
+      "number": 35,
+      "score": 0.1953,
+      "confidence_index": 59.6,
+      "omission": 1,
+      "repeat_guard": null,
+      "previous_prediction_guard": null,
+      "reasons": [
+        "工業級綜合分數"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 13,
+      "score": 0.2547,
+      "confidence_index": 62.5,
+      "omission": 0,
+      "repeat_guard": {
+        "sample": 101,
+        "repeat_hits": 18,
+        "repeat_rate": 0.1782,
+        "baseline": 0.1282,
+        "historical_support": true,
+        "passed": false,
+        "decision": "watch_only_not_main"
+      },
+      "previous_prediction_guard": null,
+      "reasons": [
         "尾數區間",
+        "中期穩定",
+        "連莊觀察不主推",
         "穩定共識"
       ],
       "stability_count": 4,
@@ -2823,158 +2954,60 @@
     },
     {
       "number": 37,
-      "score": 0.7312,
-      "confidence_index": 85.8,
-      "omission": 12,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "神經網路綜合",
-        "日期牌",
-        "穩定共識"
-      ],
-      "stability_count": 5,
-      "stability_rate": 1.0
-    },
-    {
-      "number": 27,
-      "score": 0.6631,
-      "confidence_index": 82.5,
-      "omission": 14,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "尾數區間",
-        "日期牌",
-        "穩定共識"
-      ],
-      "stability_count": 4,
-      "stability_rate": 0.8
-    },
-    {
-      "number": 20,
-      "score": 0.6388,
-      "confidence_index": 81.3,
-      "omission": 18,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "馬可夫轉移",
-        "時間序列動能",
-        "神經網路綜合"
-      ],
-      "stability_count": 4,
-      "stability_rate": 0.8
-    },
-    {
-      "number": 22,
-      "score": 0.626,
-      "confidence_index": 80.7,
-      "omission": 1,
-      "repeat_guard": null,
+      "score": 0.2427,
+      "confidence_index": 61.9,
+      "omission": 0,
+      "repeat_guard": {
+        "sample": 94,
+        "repeat_hits": 10,
+        "repeat_rate": 0.1064,
+        "baseline": 0.1282,
+        "historical_support": false,
+        "passed": false,
+        "decision": "watch_only_not_main"
+      },
       "previous_prediction_guard": null,
       "reasons": [
         "共現關聯",
-        "日期牌"
+        "日期牌",
+        "連莊守門未通過",
+        "穩定共識"
       ],
-      "stability_count": 3,
-      "stability_rate": 0.6
+      "stability_count": 4,
+      "stability_rate": 0.8
     },
     {
       "number": 3,
-      "score": 0.6135,
-      "confidence_index": 80.1,
-      "omission": 1,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "共現關聯",
-        "時間序列動能",
-        "神經網路綜合"
-      ],
-      "stability_count": 2,
-      "stability_rate": 0.4
-    },
-    {
-      "number": 36,
-      "score": 0.561,
-      "confidence_index": 77.5,
-      "omission": 1,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "工業級綜合分數"
-      ],
-      "stability_count": 3,
-      "stability_rate": 0.6
-    },
-    {
-      "number": 12,
-      "score": 0.4715,
-      "confidence_index": 73.1,
-      "omission": 17,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "日期牌"
-      ],
-      "stability_count": 2,
-      "stability_rate": 0.4
-    },
-    {
-      "number": 1,
-      "score": 0.3972,
-      "confidence_index": 69.5,
-      "omission": 2,
-      "repeat_guard": null,
+      "score": 0.1351,
+      "confidence_index": 56.6,
+      "omission": 0,
+      "repeat_guard": {
+        "sample": 94,
+        "repeat_hits": 13,
+        "repeat_rate": 0.1383,
+        "baseline": 0.1282,
+        "historical_support": false,
+        "passed": false,
+        "decision": "watch_only_not_main"
+      },
       "previous_prediction_guard": null,
       "reasons": [
         "時間序列動能",
-        "神經網路綜合"
+        "尾數區間",
+        "連莊守門未通過"
       ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 33,
-      "score": 0.3624,
-      "confidence_index": 67.8,
-      "omission": 13,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "遺漏補償",
-        "共現關聯"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
+      "stability_count": 2,
+      "stability_rate": 0.4
     },
     {
       "number": 7,
-      "score": 0.3465,
-      "confidence_index": 67.0,
-      "omission": 2,
-      "repeat_guard": null,
-      "previous_prediction_guard": null,
-      "reasons": [
-        "時間序列動能"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 30,
-      "score": 0.071,
-      "confidence_index": 53.5,
+      "score": 0.0183,
+      "confidence_index": 50.9,
       "omission": 0,
       "repeat_guard": {
-        "sample": 84,
-        "repeat_hits": 9,
-        "repeat_rate": 0.1071,
+        "sample": 75,
+        "repeat_hits": 7,
+        "repeat_rate": 0.0933,
         "baseline": 0.1282,
         "historical_support": false,
         "passed": false,
@@ -2982,27 +3015,9 @@
       },
       "previous_prediction_guard": null,
       "reasons": [
-        "連莊守門未通過"
-      ],
-      "stability_count": 1,
-      "stability_rate": 0.2
-    },
-    {
-      "number": 35,
-      "score": 0.0086,
-      "confidence_index": 50.4,
-      "omission": 0,
-      "repeat_guard": {
-        "sample": 88,
-        "repeat_hits": 9,
-        "repeat_rate": 0.1023,
-        "baseline": 0.1282,
-        "historical_support": false,
-        "passed": false,
-        "decision": "watch_only_not_main"
-      },
-      "previous_prediction_guard": null,
-      "reasons": [
+        "馬可夫轉移",
+        "時間序列動能",
+        "尾數區間",
         "連莊守門未通過"
       ],
       "stability_count": 0,
@@ -3010,9 +3025,9 @@
     },
     {
       "number": 5,
-      "score": 0.0171,
+      "score": 0.0161,
       "confidence_index": 50.8,
-      "omission": 7,
+      "omission": 8,
       "repeat_guard": null,
       "previous_prediction_guard": {
         "passed": false,
@@ -3023,7 +3038,6 @@
       },
       "reasons": [
         "昨日預測號未達極強重入門檻",
-        "時間序列動能",
         "神經網路綜合",
         "中期穩定"
       ],
@@ -3032,15 +3046,15 @@
     },
     {
       "number": 31,
-      "score": 0.0169,
+      "score": 0.0159,
       "confidence_index": 50.8,
-      "omission": 4,
+      "omission": 5,
       "repeat_guard": null,
       "previous_prediction_guard": {
         "passed": false,
         "decision": "blocked_previous_prediction",
         "validated_dependency": false,
-        "strong_condition_count": 0,
+        "strong_condition_count": 1,
         "required_strong_conditions": 2
       },
       "reasons": [
@@ -3053,30 +3067,8 @@
       "stability_rate": 0.0
     },
     {
-      "number": 23,
+      "number": 26,
       "score": 0.0145,
-      "confidence_index": 50.7,
-      "omission": 2,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 0,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "共現關聯",
-        "時間序列動能",
-        "尾數區間"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 21,
-      "score": 0.0143,
       "confidence_index": 50.7,
       "omission": 8,
       "repeat_guard": null,
@@ -3089,7 +3081,7 @@
       },
       "reasons": [
         "昨日預測號未達極強重入門檻",
-        "時間序列動能",
+        "馬可夫轉移",
         "神經網路綜合",
         "尾數區間"
       ],
@@ -3097,10 +3089,10 @@
       "stability_rate": 0.0
     },
     {
-      "number": 26,
-      "score": 0.014,
+      "number": 23,
+      "score": 0.0144,
       "confidence_index": 50.7,
-      "omission": 7,
+      "omission": 3,
       "repeat_guard": null,
       "previous_prediction_guard": {
         "passed": false,
@@ -3111,8 +3103,8 @@
       },
       "reasons": [
         "昨日預測號未達極強重入門檻",
-        "神經網路綜合",
-        "尾數區間"
+        "尾數區間",
+        "日期牌"
       ],
       "stability_count": 0,
       "stability_rate": 0.0
@@ -3121,130 +3113,6 @@
       "number": 19,
       "score": 0.014,
       "confidence_index": 50.7,
-      "omission": 11,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 1,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "遺漏補償",
-        "共現關聯",
-        "神經網路綜合"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 11,
-      "score": 0.0122,
-      "confidence_index": 50.6,
-      "omission": 25,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 1,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "遺漏補償",
-        "馬可夫轉移"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 32,
-      "score": 0.012,
-      "confidence_index": 50.6,
-      "omission": 2,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 0,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "時間序列動能",
-        "神經網路綜合"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 6,
-      "score": 0.0115,
-      "confidence_index": 50.6,
-      "omission": 10,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 0,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 24,
-      "score": 0.0106,
-      "confidence_index": 50.5,
-      "omission": 22,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 1,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "遺漏補償",
-        "尾數區間"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 34,
-      "score": 0.0101,
-      "confidence_index": 50.5,
-      "omission": 30,
-      "repeat_guard": null,
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 1,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
-        "遺漏補償"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 16,
-      "score": 0.0099,
-      "confidence_index": 50.5,
       "omission": 12,
       "repeat_guard": null,
       "previous_prediction_guard": {
@@ -3265,18 +3133,10 @@
     },
     {
       "number": 10,
-      "score": 0.0001,
-      "confidence_index": 50.0,
-      "omission": 0,
-      "repeat_guard": {
-        "sample": 101,
-        "repeat_hits": 17,
-        "repeat_rate": 0.1683,
-        "baseline": 0.1282,
-        "historical_support": true,
-        "passed": false,
-        "decision": "watch_only_not_main"
-      },
+      "score": 0.013,
+      "confidence_index": 50.6,
+      "omission": 1,
+      "repeat_guard": null,
       "previous_prediction_guard": {
         "passed": false,
         "decision": "blocked_previous_prediction",
@@ -3286,9 +3146,175 @@
       },
       "reasons": [
         "昨日預測號未達極強重入門檻",
+        "馬可夫轉移",
         "時間序列動能",
-        "日期牌",
-        "連莊觀察不主推"
+        "日期牌"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 6,
+      "score": 0.0118,
+      "confidence_index": 50.6,
+      "omission": 11,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 0,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "遺漏補償",
+        "共現關聯"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 38,
+      "score": 0.0115,
+      "confidence_index": 50.6,
+      "omission": 1,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 0,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "共現關聯"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 21,
+      "score": 0.011,
+      "confidence_index": 50.5,
+      "omission": 9,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 0,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "時間序列動能"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 32,
+      "score": 0.0104,
+      "confidence_index": 50.5,
+      "omission": 3,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 0,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "時間序列動能"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 11,
+      "score": 0.0099,
+      "confidence_index": 50.5,
+      "omission": 26,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 1,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "遺漏補償",
+        "尾數區間"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 16,
+      "score": 0.009,
+      "confidence_index": 50.4,
+      "omission": 13,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 1,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "遺漏補償",
+        "共現關聯",
+        "尾數區間"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 34,
+      "score": 0.0086,
+      "confidence_index": 50.4,
+      "omission": 31,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 1,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "遺漏補償",
+        "馬可夫轉移"
+      ],
+      "stability_count": 0,
+      "stability_rate": 0.0
+    },
+    {
+      "number": 24,
+      "score": 0.0082,
+      "confidence_index": 50.4,
+      "omission": 23,
+      "repeat_guard": null,
+      "previous_prediction_guard": {
+        "passed": false,
+        "decision": "blocked_previous_prediction",
+        "validated_dependency": false,
+        "strong_condition_count": 1,
+        "required_strong_conditions": 2
+      },
+      "reasons": [
+        "昨日預測號未達極強重入門檻",
+        "遺漏補償",
+        "尾數區間"
       ],
       "stability_count": 0,
       "stability_rate": 0.0
@@ -3300,8 +3326,8 @@
       "omission": 0,
       "repeat_guard": {
         "sample": 110,
-        "repeat_hits": 13,
-        "repeat_rate": 0.1182,
+        "repeat_hits": 14,
+        "repeat_rate": 0.1273,
         "baseline": 0.1282,
         "historical_support": false,
         "passed": false,
@@ -3316,34 +3342,7 @@
       },
       "reasons": [
         "昨日預測號未達極強重入門檻",
-        "連莊守門未通過"
-      ],
-      "stability_count": 0,
-      "stability_rate": 0.0
-    },
-    {
-      "number": 38,
-      "score": 0.0,
-      "confidence_index": 50.0,
-      "omission": 0,
-      "repeat_guard": {
-        "sample": 85,
-        "repeat_hits": 10,
-        "repeat_rate": 0.1176,
-        "baseline": 0.1282,
-        "historical_support": false,
-        "passed": false,
-        "decision": "watch_only_not_main"
-      },
-      "previous_prediction_guard": {
-        "passed": false,
-        "decision": "blocked_previous_prediction",
-        "validated_dependency": false,
-        "strong_condition_count": 0,
-        "required_strong_conditions": 2
-      },
-      "reasons": [
-        "昨日預測號未達極強重入門檻",
+        "尾數區間",
         "連莊守門未通過"
       ],
       "stability_count": 0,
@@ -3358,10 +3357,10 @@
       "target_precision_rate": 0.95,
       "goal_label": "獨支精準1中1",
       "numbers": [
-        13
+        28
       ],
-      "score_sum": 0.9706,
-      "avg_score": 0.9706,
+      "score_sum": 0.944,
+      "avg_score": 0.944,
       "theoretical_probability": {
         "hit_goal": 1,
         "pool_size": 1,
@@ -3369,10 +3368,10 @@
         "odds_1_in": 7.8
       },
       "zones": {
-        "11-20": 1
+        "21-30": 1
       },
       "tails": {
-        "3": 1
+        "8": 1
       }
     },
     "two_hit_one": {
@@ -3383,10 +3382,10 @@
       "goal_label": "2中1~2",
       "numbers": [
         9,
-        13
+        28
       ],
-      "score_sum": 1.9022,
-      "avg_score": 0.9511,
+      "score_sum": 1.8238,
+      "avg_score": 0.9119,
       "theoretical_probability": {
         "hit_goal": 1,
         "pool_size": 2,
@@ -3395,11 +3394,11 @@
       },
       "zones": {
         "01-10": 1,
-        "11-20": 1
+        "21-30": 1
       },
       "tails": {
         "9": 1,
-        "3": 1
+        "8": 1
       }
     },
     "three_hit_two": {
@@ -3409,12 +3408,12 @@
       "target_precision_rate": 0.95,
       "goal_label": "3中2~3",
       "numbers": [
+        4,
         9,
-        13,
         28
       ],
-      "score_sum": 2.7902,
-      "avg_score": 0.9301,
+      "score_sum": 2.6666,
+      "avg_score": 0.8889,
       "theoretical_probability": {
         "hit_goal": 2,
         "pool_size": 3,
@@ -3422,13 +3421,12 @@
         "odds_1_in": 26.11
       },
       "zones": {
-        "01-10": 1,
-        "11-20": 1,
+        "01-10": 2,
         "21-30": 1
       },
       "tails": {
+        "4": 1,
         "9": 1,
-        "3": 1,
         "8": 1
       }
     },
@@ -3441,12 +3439,12 @@
       "numbers": [
         4,
         9,
-        13,
         15,
+        17,
         28
       ],
-      "score_sum": 4.4261,
-      "avg_score": 0.8852,
+      "score_sum": 4.2079,
+      "avg_score": 0.8416,
       "theoretical_probability": {
         "hit_goal": 2,
         "pool_size": 5,
@@ -3461,8 +3459,8 @@
       "tails": {
         "4": 1,
         "9": 1,
-        "3": 1,
         "5": 1,
+        "7": 1,
         "8": 1
       }
     },
@@ -3476,15 +3474,15 @@
         2,
         4,
         9,
-        13,
         15,
+        17,
+        18,
         25,
         28,
-        37,
         39
       ],
-      "score_sum": 7.4896,
-      "avg_score": 0.8322,
+      "score_sum": 7.1445,
+      "avg_score": 0.7938,
       "theoretical_probability": {
         "hit_goal": 3,
         "pool_size": 9,
@@ -3493,102 +3491,101 @@
       },
       "zones": {
         "01-10": 3,
-        "11-20": 2,
+        "11-20": 3,
         "21-30": 2,
-        "31-39": 2
+        "31-39": 1
       },
       "tails": {
         "2": 1,
         "4": 1,
         "9": 2,
-        "3": 1,
         "5": 2,
-        "8": 1,
-        "7": 1
+        "7": 1,
+        "8": 2
       },
       "wheel_tickets": [
         [
           2,
           4,
-          13,
           15,
+          17,
           39
         ],
         [
           2,
+          9,
+          18,
           25,
-          28,
-          37,
           39
         ],
         [
           4,
           9,
-          13,
+          17,
           25,
-          37
-        ],
-        [
-          2,
-          9,
-          15,
-          28,
-          37
-        ],
-        [
-          4,
-          9,
-          13,
-          28,
-          39
+          28
         ],
         [
           4,
           15,
-          25,
+          18,
           28,
           39
         ],
         [
           2,
           9,
-          13,
           15,
+          17,
+          28
+        ],
+        [
+          2,
+          15,
+          17,
+          18,
           25
         ],
         [
-          2,
-          4,
-          13,
-          28,
-          37
-        ],
-        [
           4,
           9,
           15,
-          37,
-          39
-        ],
-        [
-          9,
-          13,
           25,
-          28,
           39
         ],
         [
-          13,
-          15,
+          9,
+          17,
+          18,
           28,
-          37,
           39
         ],
         [
           2,
           4,
-          9,
+          18,
           25,
+          28
+        ],
+        [
+          2,
+          17,
+          25,
+          28,
+          39
+        ],
+        [
+          2,
+          4,
+          9,
+          15,
+          18
+        ],
+        [
+          2,
+          4,
+          17,
+          18,
           39
         ]
       ],
@@ -3607,15 +3604,15 @@
     "rolling_windows": {
       "60": {
         "rounds": 60,
-        "top10_avg_hits": 1.333,
-        "top15_avg_hits": 1.833,
-        "top10_edge_vs_random": 0.0513
+        "top10_avg_hits": 1.35,
+        "top15_avg_hits": 1.85,
+        "top10_edge_vs_random": 0.0679
       },
       "120": {
         "rounds": 120,
-        "top10_avg_hits": 1.25,
-        "top15_avg_hits": 1.825,
-        "top10_edge_vs_random": -0.0321
+        "top10_avg_hits": 1.242,
+        "top15_avg_hits": 1.817,
+        "top10_edge_vs_random": -0.0404
       },
       "360": {
         "rounds": 360,
@@ -3630,19 +3627,15 @@
       "window": 5,
       "hot": [
         [
-          29,
-          2
-        ],
-        [
-          39,
-          2
-        ],
-        [
           3,
-          2
+          3
         ],
         [
           23,
+          2
+        ],
+        [
+          7,
           2
         ],
         [
@@ -3650,23 +3643,27 @@
           2
         ],
         [
-          2,
-          1
-        ],
-        [
-          25,
-          1
-        ],
-        [
-          31,
-          1
+          14,
+          2
         ],
         [
           18,
           1
         ],
         [
+          29,
+          1
+        ],
+        [
+          39,
+          1
+        ],
+        [
           1,
+          1
+        ],
+        [
+          17,
           1
         ]
       ]
@@ -3676,11 +3673,7 @@
       "hot": [
         [
           28,
-          5
-        ],
-        [
-          36,
-          3
+          4
         ],
         [
           17,
@@ -3695,16 +3688,8 @@
           3
         ],
         [
-          8,
-          2
-        ],
-        [
-          21,
-          2
-        ],
-        [
-          22,
-          2
+          3,
+          3
         ],
         [
           9,
@@ -3712,6 +3697,18 @@
         ],
         [
           26,
+          2
+        ],
+        [
+          36,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          25,
           2
         ]
       ]
@@ -3732,6 +3729,10 @@
           5
         ],
         [
+          3,
+          5
+        ],
+        [
           13,
           4
         ],
@@ -3740,7 +3741,7 @@
           4
         ],
         [
-          3,
+          37,
           4
         ],
         [
@@ -3753,10 +3754,6 @@
         ],
         [
           39,
-          4
-        ],
-        [
-          17,
           4
         ]
       ]
@@ -3773,19 +3770,15 @@
           12
         ],
         [
-          5,
-          10
-        ],
-        [
-          17,
-          10
-        ],
-        [
           13,
-          10
+          11
         ],
         [
           4,
+          9
+        ],
+        [
+          17,
           9
         ],
         [
@@ -3793,8 +3786,8 @@
           9
         ],
         [
-          15,
-          8
+          5,
+          9
         ],
         [
           39,
@@ -3802,6 +3795,10 @@
         ],
         [
           26,
+          8
+        ],
+        [
+          8,
           8
         ]
       ]
@@ -3811,7 +3808,7 @@
       "hot": [
         [
           13,
-          20
+          21
         ],
         [
           28,
@@ -3830,10 +3827,6 @@
           17
         ],
         [
-          9,
-          16
-        ],
-        [
           19,
           16
         ],
@@ -3847,6 +3840,10 @@
         ],
         [
           5,
+          15
+        ],
+        [
+          9,
           15
         ]
       ]
